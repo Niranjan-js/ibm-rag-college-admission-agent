@@ -11,7 +11,7 @@
 | **Name** | S. Niranjan |
 | **Email** | niranniranjan66@gmail.com |
 | **Mobile / WhatsApp** | 7603812502 |
-| **GitHub** | [IBM-internships-](https://github.com/Niranjan-js/IBM-internships-.git) |
+| **GitHub** | [ibm-rag-college-admission-agent](https://github.com/Niranjan-js/ibm-rag-college-admission-agent) |
 | **Domain** | Artificial Intelligence / Education Technology |
 | **Project Title** | IBM Internship Assistant RAG — College Admission Agent |
 
